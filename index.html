@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>IOPN DeFi Hub</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#050816;
+color:white;
+}
+
+header{
+padding:20px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#0d1328;
+border-bottom:1px solid rgba(255,255,255,.1);
+}
+
+.logo{
+font-size:24px;
+font-weight:700;
+color:#4ade80;
+}
+
+.connect-btn{
+padding:12px 24px;
+border:none;
+border-radius:10px;
+background:#4ade80;
+font-weight:600;
+cursor:pointer;
+}
+
+.hero{
+padding:80px 20px;
+text-align:center;
+}
+
+.hero h1{
+font-size:52px;
+margin-bottom:20px;
+}
+
+.hero p{
+opacity:.8;
+max-width:800px;
+margin:auto;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:25px;
+padding:40px;
+}
+
+.card{
+background:#0f172a;
+border:1px solid rgba(255,255,255,.08);
+border-radius:20px;
+padding:25px;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+border-color:#4ade80;
+}
+
+.card h2{
+margin-bottom:15px;
+color:#4ade80;
+}
+
+.input{
+width:100%;
+padding:12px;
+margin-bottom:10px;
+border:none;
+border-radius:10px;
+background:#1e293b;
+color:white;
+}
+
+.action-btn{
+width:100%;
+padding:12px;
+border:none;
+border-radius:10px;
+background:#4ade80;
+font-weight:600;
+cursor:pointer;
+}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+padding:40px;
+}
+
+.stat-box{
+background:#0f172a;
+padding:20px;
+border-radius:16px;
+text-align:center;
+}
+
+footer{
+text-align:center;
+padding:40px;
+opacity:.6;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">IOPN DeFi Hub</div>
+<button class="connect-btn" onclick="connectWallet()">
+Connect Wallet
+</button>
+</header>
+
+<section class="hero">
+<h1>All-In-One DeFi Platform</h1>
+<p>
+Swap, Lending, Staking, Yield Farming, Bridge, Insurance,
+Stablecoin Management, dan Portfolio Analytics dalam satu dashboard.
+</p>
+</section>
+
+<section class="stats">
+
+<div class="stat-box">
+<h3>Total TVL</h3>
+<h2>$12.5M</h2>
+</div>
+
+<div class="stat-box">
+<h3>Stakers</h3>
+<h2>18,000+</h2>
+</div>
+
+<div class="stat-box">
+<h3>Liquidity Pools</h3>
+<h2>120+</h2>
+</div>
+
+<div class="stat-box">
+<h3>Supported Chains</h3>
+<h2>12</h2>
+</div>
+
+</section>
+
+<div class="grid">
+
+<!-- SWAP -->
+
+<div class="card">
+<h2>🔄 Token Swap</h2>
+
+<input class="input" placeholder="From Token">
+<input class="input" placeholder="Amount">
+<input class="input" placeholder="To Token">
+
+<button class="action-btn">
+Swap Token
+</button>
+</div>
+
+<!-- LENDING -->
+
+<div class="card">
+<h2>🏦 Lending & Borrowing</h2>
+
+<p>Simpan aset untuk mendapatkan bunga atau gunakan sebagai jaminan pinjaman.</p>
+
+<br>
+
+<button class="action-btn">
+Open Lending
+</button>
+</div>
+
+<!-- STAKING -->
+
+<div class="card">
+<h2>🔒 Staking</h2>
+
+<input class="input" placeholder="Jumlah PLUME">
+
+<button class="action-btn">
+Stake Now
+</button>
+</div>
+
+<!-- YIELD FARMING -->
+
+<div class="card">
+<h2>🌾 Yield Farming</h2>
+
+<p>Tambah likuiditas PLUME / USDT dan dapatkan reward.</p>
+
+<br>
+
+<button class="action-btn">
+Add Liquidity
+</button>
+</div>
+
+<!-- BRIDGE -->
+
+<div class="card">
+<h2>🌉 Cross Chain Bridge</h2>
+
+<select class="input">
+<option>Plume Network</option>
+<option>Ethereum</option>
+<option>BSC</option>
+<option>Polygon</option>
+</select>
+
+<select class="input">
+<option>Ethereum</option>
+<option>BSC</option>
+<option>Polygon</option>
+</select>
+
+<button class="action-btn">
+Bridge Asset
+</button>
+</div>
+
+<!-- INSURANCE -->
+
+<div class="card">
+<h2>🛡 DeFi Insurance</h2>
+
+<p>Perlindungan aset terhadap risiko smart contract.</p>
+
+<br>
+
+<button class="action-btn">
+Buy Coverage
+</button>
+</div>
+
+<!-- STABLECOIN -->
+
+<div class="card">
+<h2>💵 Stablecoin Vault</h2>
+
+<p>Kelola USDT, USDC dan aset stabil lainnya.</p>
+
+<br>
+
+<button class="action-btn">
+Manage Vault
+</button>
+</div>
+
+<!-- PORTFOLIO -->
+
+<div class="card">
+<h2>📊 Portfolio Dashboard</h2>
